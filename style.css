@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+:root{
+  --bg:#f7f9fc;--surface:#ffffff;--text:#101828;--muted:#667085;
+  --line:#e4e7ec;--accent:#315efb;--accent2:#153bba;--soft:#eef3ff;
+  --shadow:0 18px 50px rgba(16,24,40,.08);--radius:24px
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"DM Sans",sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{color:inherit;text-decoration:none}
+.navbar{height:76px;display:flex;align-items:center;gap:34px;padding:0 6vw;background:rgba(255,255,255,.88);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20;backdrop-filter:blur(14px)}
+.logo{font:700 28px "Space Grotesk";margin-right:auto}.logo span{color:var(--accent)}
+nav{display:flex;gap:25px}nav a{font-size:14px;color:#475467;font-weight:600}nav a:hover{color:var(--accent)}
+.nav-btn{padding:10px 17px;border:1px solid var(--line);border-radius:12px;font-size:14px;font-weight:700;background:white}
+.section{padding:105px 8vw;max-width:1400px;margin:auto}.soft{max-width:none;background:#f0f4fa}.soft>*{max-width:1175px;margin-left:auto;margin-right:auto}
+.hero{min-height:calc(100vh - 76px);display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:70px;padding-top:80px}
+.eyebrow,.tag,.mini-label{font-size:12px;letter-spacing:.14em;font-weight:800;color:var(--accent)}
+.hero h1{font:700 clamp(45px,6vw,78px)/1.03 "Space Grotesk";letter-spacing:-.045em;margin:16px 0}
+.hero h1 span{color:var(--accent)}
+.hero h2{font:600 clamp(22px,3vw,36px)/1.2 "Space Grotesk";max-width:720px;letter-spacing:-.025em}
+.hero h2 strong{color:#475467}
+.lead{color:var(--muted);max-width:640px;font-size:18px;margin:25px 0 30px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;padding:13px 20px;border-radius:13px;font-weight:700;border:1px solid var(--line);transition:.2s}.btn:hover{transform:translateY(-2px)}
+.primary{background:var(--accent);color:white;border-color:var(--accent)}.primary:hover{background:var(--accent2)}
+.secondary{background:white}.quick-links{display:flex;gap:10px;margin-top:22px;color:var(--muted);font-size:13px}.quick-links a:first-child{color:var(--text)}
+.hero-card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:32px;padding:48px;box-shadow:var(--shadow);overflow:hidden}
+.card-glow{position:absolute;width:190px;height:190px;background:#dbe5ff;border-radius:50%;right:-70px;top:-70px;filter:blur(2px)}
+.avatar{width:86px;height:86px;border-radius:24px;display:grid;place-items:center;background:var(--soft);color:var(--accent);font:700 30px "Space Grotesk";margin-bottom:60px;position:relative}
+.hero-card h3{font:700 32px "Space Grotesk";margin:9px 0}.hero-card>p:not(.mini-label){color:var(--muted)}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);margin-top:34px;padding-top:25px;gap:15px}.stat-row strong{display:block;font:700 24px "Space Grotesk"}.stat-row small{color:var(--muted);font-size:12px}
+.section-heading{margin-bottom:45px}.section-heading h2{font:700 clamp(34px,4vw,52px)/1.1 "Space Grotesk";letter-spacing:-.04em;margin-top:10px;max-width:750px}.muted{color:var(--muted);margin-top:12px}
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:55px;align-items:start}.about-text{font-size:19px;color:#475467;max-width:720px}.about-text p+p{margin-top:20px}.about-text strong{color:var(--text)}
+.about-note{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:34px;box-shadow:0 8px 30px rgba(16,24,40,.04)}.about-note span{font-size:11px;font-weight:800;letter-spacing:.14em;color:var(--accent)}.about-note h3{font:600 25px "Space Grotesk";margin:13px 0}.about-note p{color:var(--muted)}
+.skills-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.skill-card{background:white;border:1px solid var(--line);padding:28px;border-radius:20px;min-height:180px;transition:.2s}.skill-card:hover,.project-card:hover,.contact-card:hover,.cert-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}.skill-card span{color:var(--accent);font-size:12px;font-weight:800}.skill-card h3{font:600 23px "Space Grotesk";margin:25px 0 5px}.skill-card p,.project-card p,.cert-card p{color:var(--muted);font-size:14px}
+.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project-card{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:34px;transition:.2s}.project-card.featured{grid-column:span 2;display:grid;grid-template-columns:90px 1fr;gap:20px}.project-number{font:700 18px "Space Grotesk";color:#98a2b3}.project-card h3{font:600 29px "Space Grotesk";margin:8px 0 10px}.project-card>a{display:inline-block;margin-top:22px;color:var(--accent);font-weight:700;font-size:14px}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.chips span{font-size:11px;font-weight:700;background:var(--soft);color:#344054;padding:6px 10px;border-radius:100px}
+.timeline{border-left:2px solid #d0d5dd;margin-left:9px}.timeline-item{display:grid;grid-template-columns:90px 1fr;gap:25px;padding:0 0 42px 30px;position:relative}.timeline-item:before{content:"";position:absolute;left:-7px;top:3px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:3px solid #f0f4fa}.timeline-item span{font-size:11px;font-weight:800;color:var(--accent);letter-spacing:.1em}.timeline-item h3{font:600 22px "Space Grotesk"}.timeline-item p{color:var(--muted);margin-top:4px}
+.education-card{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:35px;display:grid;grid-template-columns:150px 1fr 70px;align-items:center;gap:30px}.edu-year{font:700 17px "Space Grotesk"}.education-card h3{font:600 26px "Space Grotesk";margin:5px 0}.education-card p:last-child{color:var(--muted)}.edu-badge{width:60px;height:60px;border-radius:17px;display:grid;place-items:center;background:var(--soft);color:var(--accent);font-weight:800}
+.cert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.cert-card{background:white;border:1px solid var(--line);border-radius:20px;padding:30px;transition:.2s}.cert-card span{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:#e9f9ef;color:#17834d;font-weight:800}.cert-card h3{font:600 22px "Space Grotesk";margin:20px 0 7px}
+.goal{padding-top:40px;padding-bottom:40px}.goal-box{background:#111827;color:white;border-radius:32px;padding:65px 7%;position:relative;overflow:hidden}.goal-box:after{content:"";position:absolute;width:300px;height:300px;border:1px solid rgba(255,255,255,.12);border-radius:50%;right:-80px;top:-120px}.goal-box h2{font:700 clamp(35px,5vw,60px)/1.08 "Space Grotesk";max-width:800px;letter-spacing:-.04em;margin:13px 0}.goal-box>p:not(.eyebrow){color:#98a2b3;max-width:650px;margin-bottom:28px}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.contact-card{background:white;border:1px solid var(--line);border-radius:20px;padding:28px;transition:.2s}.contact-card span,.contact-card small{display:block;color:var(--muted);font-size:12px}.contact-card strong{display:block;font:600 19px "Space Grotesk";margin:12px 0}
+footer{border-top:1px solid var(--line);padding:25px 8vw;display:flex;justify-content:space-between;color:var(--muted);font-size:13px}footer a{color:var(--accent);font-weight:700}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+@media(max-width:900px){nav{display:none}.hero{grid-template-columns:1fr;padding-top:65px}.hero-card{max-width:600px}.skills-grid{grid-template-columns:repeat(2,1fr)}.about-grid{grid-template-columns:1fr}.cert-grid,.contact-grid{grid-template-columns:1fr}.project-card.featured{grid-column:span 1;display:block}.education-card{grid-template-columns:1fr}.edu-badge{display:none}}
+@media(max-width:560px){.navbar{padding:0 5vw}.nav-btn{display:none}.section{padding:75px 6vw}.hero h1{font-size:47px}.hero-card{padding:32px}.skills-grid,.project-grid{grid-template-columns:1fr}.quick-links{flex-wrap:wrap}.goal-box{padding:45px 28px}footer{padding:22px 6vw;gap:15px;flex-direction:column}}
